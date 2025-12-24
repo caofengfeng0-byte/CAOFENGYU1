@@ -1,0 +1,7 @@
+{
+  "name": "Magical AI Christmas Tree",
+  "description": "A stunning 3D particle Christmas tree with hand gesture recognition using Three.js and MediaPipe. Control the tree with your hands: Fist to scale, wave to change colors, and pinch to focus.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
